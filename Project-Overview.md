@@ -71,5 +71,5 @@ Responsible for buildroot image, base service and init script, synchronization m
 Responsible for SPI interface to LED string, help with buildroot image, IoT backend, remote control interface
 
 
-# Schedule Page
-TBD: Include link to shared schedule wiki page below.
+# Schedule
+See the [Project Schedule Page](https://github.com/cu-ecen-5013/final-project-JiabinLin12/wiki/Final-Project-Assignment-Schedule-Page)
