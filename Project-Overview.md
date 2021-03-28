@@ -53,9 +53,10 @@ N/A
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at [link](https://github.com/cu-ecen-5013/final-project-solnus)
+Buildroot Repository will be hosted at [link](https://github.com/cu-ecen-5013/final-project-JiabinLin12)
 
-Application code will be hosted in in a repository at [link](https://github.com/cu-ecen-5013/final-project-JiabinLin12)
+Application code will be hosted in in a repository at [link](https://github.com/cu-ecen-5013/final-project-solnus)
+
 
 
 # Group Overview
