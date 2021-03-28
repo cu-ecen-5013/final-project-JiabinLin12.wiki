@@ -6,7 +6,7 @@ The high-level system design is as follows:
 
 * Each Raspberry Pi will be connected to an addressable LED string. Using the open-source rpi_ws281x project, the service can control the LEDs over SPI (or GPIO).
 * Each Raspberry Pi will run a service for remote control and synchronization, such that all devices configure the addressable LED patterns at the same time. 
-* Each Raspberry Pi will use the AWS IoT framework, connecting the service to the AWS back-end, and honoring any commands received as a remote control interface.
+* Each Raspberry Pi will use the Azure IoT framework, connecting the service to the Azure back-end, and honoring any commands received as a remote control interface.
 # Target Build System
 We plan to use buildroot for this project, with separate targets as required for the Raspberry Pi Zero W and Raspberry Pi 3B+. There appears to be sufficient existing documentation in this configuration to have low risk in generating a working image for the Raspberry Pi hardware.
 
