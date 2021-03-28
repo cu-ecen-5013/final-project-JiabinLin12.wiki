@@ -22,7 +22,7 @@ We will acquire one Raspberry Pi 3B+ from the department, and use an additional 
 
 
 # Open Source Projects Used
-[AWS IOT Core](https://docs.aws.amazon.com/iot/latest/developerguide/connecting-to-existing-device.html) \
+[Azure IoT](https://github.com/cu-ecen-5013/yocto-stm32mp1/wiki/Azure-IoT-Setup) \
 This library will be used to expose a remote control interface for high-level control of the device. \
 
 [rip_ws281x](https://github.com/jgarff/rpi_ws281x) \
