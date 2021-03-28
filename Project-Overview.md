@@ -65,7 +65,7 @@ Application code will be hosted in in a repository at [link](https://github.com/
 
 
 [Steve Rizor](https://github.com/cu-ecen-5013/final-project-solnus) \
-Responsible for buildroot image, base service and init script, synchronization mechanism, and boot time optimization \
+Responsible for buildroot image, base service and init script, synchronization mechanism, and boot time optimization 
 
 [Jiabin Lin](https://github.com/cu-ecen-5013/final-project-JiabinLin12) \
 Responsible for SPI interface to LED string, help with buildroot image, IoT backend, remote control interface
