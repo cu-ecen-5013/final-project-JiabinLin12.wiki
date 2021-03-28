@@ -53,7 +53,7 @@ N/A
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at **link**
+Buildroot Repository will be hosted at [link](https://github.com/cu-ecen-5013/final-project-solnus)
 
 Application code will be hosted in in a repository at [link](https://github.com/cu-ecen-5013/final-project-JiabinLin12)
 
@@ -63,10 +63,10 @@ Application code will be hosted in in a repository at [link](https://github.com/
 ## Team project members:
 
 
-Steve Rizor \
+[Steve Rizor](https://github.com/cu-ecen-5013/final-project-solnus) \
 Responsible for buildroot image, base service and init script, synchronization mechanism, and boot time optimization \
 
-Jiabin Lin \
+[Jiabin Lin](https://github.com/cu-ecen-5013/final-project-JiabinLin12) \
 Responsible for SPI interface to LED string, help with buildroot image, IoT backend, remote control interface
 
 
