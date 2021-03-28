@@ -2,7 +2,7 @@
 The goal of this project is to develop a working prototype for outdoor LED lighting using addressable LEDs attached to multiple synchronized devices, with remote control using WiFi. The motivation behind the project is to delve into several dependent topics (buildroot, socket communication, remote control, boot time optimization, etc), as well as to end with a functional product for actual use.
 The high-level system design is as follows:
 
-![blockdiagram](blockdiagram.png "Title")
+![](https://github.com/cu-ecen-5013/final-project-JiabinLin12/blob/master/blockdiagram.png)
 
 * Each Raspberry Pi will be connected to an addressable LED string. Using the open-source rpi_ws281x project, the service can control the LEDs over SPI (or GPIO).
 * Each Raspberry Pi will run a service for remote control and synchronization, such that all devices configure the addressable LED patterns at the same time. 
