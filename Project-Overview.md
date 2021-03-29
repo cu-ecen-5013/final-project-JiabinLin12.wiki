@@ -53,9 +53,9 @@ N/A
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at [link](https://github.com/cu-ecen-5013/final-project-JiabinLin12)
+Buildroot functionality will be hosted on [github](https://github.com/cu-ecen-5013/final-project-JiabinLin12), containing the external configuration for buildroot and a submodule for buildroot itself.
 
-Application code will be hosted in in a repository at [link](https://github.com/cu-ecen-5013/final-project-solnus)
+Application code will be hosted on [github](https://github.com/cu-ecen-5013/final-project-solnus), containing the service for controlling the addressable LEDs and other features.
 
 
 
