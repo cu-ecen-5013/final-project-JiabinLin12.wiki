@@ -1,11 +1,11 @@
 # Overview
-The goal of this project is to develop a working prototype for outdoor LED lighting using addressable LEDs attached to multiple synchronized devices, with remote control using WiFi. The motivation behind the project is to delve into several dependent topics (buildroot, socket communication, remote control, boot time optimization, etc), as well as to end with a functional product for actual use.
+The goal of this project is to develop a working prototype for outdoor LED lighting using addressable LEDs attached to multiple devices, with remote control using WiFi. The motivation behind the project is to delve into several dependent topics (buildroot, socket communication, remote control, boot time optimization, etc), as well as to end with a functional product for actual use.
 The high-level system design is as follows:
 
 ![](https://github.com/cu-ecen-5013/final-project-JiabinLin12/blob/master/wiki-resources/design/blockdiagram.png)
 
 * Each Raspberry Pi will be connected to an addressable LED string. Using the open-source rpi_ws281x project, the service can control the LEDs over SPI (or GPIO).
-* Each Raspberry Pi will run a service for remote control and synchronization, such that all devices configure the addressable LED patterns at the same time. 
+* Each Raspberry Pi will run a service for remote control, such that all devices configure the addressable LED patterns at the same time. 
 * Each Raspberry Pi will use the Azure IoT framework, connecting the service to the Azure back-end, and honoring any commands received as a remote control interface.
 # Target Build System
 We plan to use buildroot for this project, with separate targets as required for the Raspberry Pi Zero W and Raspberry Pi 3B+. There appears to be sufficient existing documentation in this configuration to have low risk in generating a working image for the Raspberry Pi hardware.
@@ -42,7 +42,6 @@ Full Project Content
 1. Use buildroot to generate a Raspberry Pi image
 1. Develop/build/install software for interfacing with SPI or GPIO to control addressable LED strings
 1. Configure WiFi in Buildroot image for headless operation
-1. Develop/build/install socket server and client interfaces for synchronization of multiple devices
 1. Optimize buildroot image for boot speed
 1. Run AMS IoT Core in Buildroot image 
 1. Enable remote control of clients using AMS IoT Core
@@ -65,7 +64,7 @@ Application code will be hosted on [github](https://github.com/cu-ecen-5013/fina
 
 
 [Steve Rizor](https://github.com/cu-ecen-5013/final-project-solnus) \
-Responsible for buildroot image, base service and init script, synchronization mechanism, and boot time optimization 
+Responsible for buildroot image, base service and init script, build infrastructure, and boot time optimization 
 
 [Jiabin Lin](https://github.com/cu-ecen-5013/final-project-JiabinLin12) \
 Responsible for SPI interface to LED string, help with buildroot image, IoT backend, remote control interface
@@ -73,3 +72,6 @@ Responsible for SPI interface to LED string, help with buildroot image, IoT back
 
 # Schedule
 See the [Project Schedule Page](https://github.com/cu-ecen-5013/final-project-JiabinLin12/wiki/Final-Project-Assignment-Schedule-Page)
+
+# Updates
+- [4/11] Updated to remove synchronization features between multiple nodes, due to reprioritization
