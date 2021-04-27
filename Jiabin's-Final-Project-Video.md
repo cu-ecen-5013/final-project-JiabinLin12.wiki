@@ -3,7 +3,7 @@
 This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
 
 # Video Outline
-See <>
+See <[Link To Video](https://youtu.be/3dBhiNChnkg)>
 
 The video demonstrates:
 * Azure IoT communication on Buildroot
