@@ -1,6 +1,6 @@
 # Overview
 
-This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
+This page provide's an overview of Jiabin's contribution to the AESD Final Project <Projectname>
 
 # Video Outline
 See <[Link To Video](https://youtu.be/3dBhiNChnkg)>
