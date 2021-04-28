@@ -6,22 +6,26 @@ This page provide's an overview of <studentname's> contribution to the AESD Fina
 See <[Link To Video](https://youtu.be/3dBhiNChnkg)>
 
 The video demonstrates:
-* Azure IoT communication on Buildroot
-* Custom web app 
-* Sending command from web app to Azure cloud
-* Receiving command in target
-* LED effects 
+* Azure IoT hub
+* Azure IoT receiver code
+* Message handler 
+* Web App sender code
+* Web app interface
+* Service code auto start on Buildroot
+* Demo sending message and receiving message
+* LED effect 
 
 ## Challenges
 My most difficult challenge when implementing this project were:
-* **Building Azure library to our code in both target and host.** I am having some trouble finding good instruction about this aspect. 
-* **Debugging in the target system.** The LED light strip library we used are required to run in RPI, otherwise the init step will fail. I solved this by downloading ubuntu 18.04 in RPI, and debug everything in RPI.
+* **Building Azure library to our code in both target and host.** I am having some trouble finding good instructions to build all these dependency together.   
+* **Learning Azure IoT.** I did not know anything about IoT, cloud, MQTT communication before I started this project, it took me a lot of time doing research and learn about these topic.
+* **Node.js** Azure IoT has a library that support Node.js, it is easier to make a web app using Node.js compare to other languages Azure IoT support. However, I did not know too much about website languages, and it took me a long time to figure out how things work. 
 
 ## Lessons Learned
 The most important topics I learned from this project were:
 * **Azure IoT.** This project definitely help me get familiar with IoT and the potential things I can do with Azure IoT. 
-* **Python Kivy GUI.** Although we are not using this as our final project, I still get a lot of experience trying to implement this. I also gained some knowledge on deploying an application in IOS. 
-* **Web app.** I did not have too much experience working with website, and had a lot of trouble when trying to implement the web app. I can not say I fully understand how this work, but I definitely know a lot more than before. 
-* **Cross Compile.** I did not fully understand how cross compile work when I was doing the assignment. However, doing this project and with Steve's help, I understand this area a lot better now.
+* **Web app.** I am getting a lot familiar with the website languages and its structure throughout this project.
+* **Python Kivy GUI and IOS App development.** Although we are not using this as our final project, I still get a lot of experience trying to implement and deploy the app in the IOS. 
+* **Cross Compile.** I did not fully understand how cross compile work when I was doing the assignment. This project helps me understand a lot better on this topic
 
 
