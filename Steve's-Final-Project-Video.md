@@ -3,7 +3,7 @@
 This page provide's an overview of Steve's contribution to the AESD Final Project.
 
 # Video Outline
-See <[Link To Video](TBD)>
+See <[Project Source Overview](https://drive.google.com/file/d/1CPgtpMNLcJyZ4L26uJrU8Rv_R9yLN612/view?usp=sharing)> and <[Hardware Demo](https://drive.google.com/file/d/1NlBqz0URqzvJRc_eEIZGh14q4K_6JqNY/view?usp=sharing)>
 
 The video demonstrates:
 * The project's buildroot setup
